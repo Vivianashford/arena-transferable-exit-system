@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Transferable Exit System™ — The Arena Partners</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FAF7F2;--dark:#1A1A1A;--gold:#B8943E;--gold-light:#D4B96A;--warm-gray:#6B6560;--light-gray:#E8E4DF;--off-white:#F5F2ED;--deep-navy:#0D1B2A;--forest:#2D4A3E;--red-dark:#6B2D2D;--red-bg:#F8F0EE;--green-bg:#EEF5F1}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',Georgia,serif;background:var(--cream);color:var(--dark);line-height:1.7;font-size:18px;-webkit-font-smoothing:antialiased}
+.hero{background:var(--deep-navy);color:var(--cream);padding:56px 24px 68px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 25% 45%,rgba(184,148,62,.06) 0%,transparent 55%);pointer-events:none}
+.hero-inner{max-width:760px;margin:0 auto;position:relative;z-index:1}
+.hero-label{font-size:12px;text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-weight:600;margin-bottom:20px}
+.hero-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(26px,4.5vw,40px);font-weight:700;line-height:1.22;margin-bottom:12px}
+.hero-title em{font-style:normal;color:var(--gold)}
+.hero-sub{font-size:18px;color:#B0ABA5;font-weight:300;line-height:1.8;margin-bottom:40px;max-width:600px}
+.vsl-box{background:rgba(0,0,0,.3);aspect-ratio:16/9;border-radius:5px;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 20px 56px rgba(0,0,0,.3);border:1px solid rgba(184,148,62,.12);margin-bottom:20px}
+.play-btn{width:70px;height:70px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform .3s,box-shadow .3s}
+.play-btn:hover{transform:scale(1.08);box-shadow:0 0 36px rgba(184,148,62,.35)}
+.play-btn::after{content:'';width:0;height:0;border-style:solid;border-width:11px 0 11px 19px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.vsl-caption{font-size:14px;color:#7A756F;text-align:center;font-style:italic;font-weight:300}
+.intro-bar{padding:52px 24px;background:var(--off-white);border-top:1px solid var(--light-gray);border-bottom:1px solid var(--light-gray);text-align:center}
+.intro-bar .inner{max-width:700px;margin:0 auto}
+.intro-headline{font-family:'Playfair Display',Georgia,serif;font-size:clamp(22px,3.5vw,30px);font-weight:700;color:var(--deep-navy);line-height:1.35;margin-bottom:16px}
+.intro-headline em{font-style:normal;color:var(--gold)}
+.intro-sub{font-size:17px;color:var(--warm-gray);font-weight:300;line-height:1.75;max-width:580px;margin:0 auto}
+.pair-section{padding:0 24px}.pair-inner{max-width:760px;margin:0 auto}
+.pain-header{padding:56px 0 0}
+.pain-num{font-family:'Playfair Display',Georgia,serif;font-size:13px;font-weight:700;color:var(--gold);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.pain-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(22px,3.5vw,28px);font-weight:700;color:var(--deep-navy);line-height:1.3;margin-bottom:8px}
+.pain-stat-line{font-size:16px;color:var(--red-dark);font-weight:500;margin-bottom:24px}
+.story-card{background:var(--red-bg);border-left:3px solid var(--red-dark);padding:28px;margin-bottom:20px}
+.story-tag{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--red-dark);font-weight:700;margin-bottom:10px}
+.story-name{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:600;color:var(--dark);margin-bottom:8px;line-height:1.35}
+.story-body{font-size:16px;color:var(--warm-gray);line-height:1.75;font-weight:300}
+.story-cost{margin-top:12px;font-size:16px;font-weight:600;color:var(--red-dark)}
+.solution-card{background:var(--green-bg);border-left:3px solid var(--forest);padding:28px;margin-bottom:48px}
+.solution-tag{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--forest);font-weight:700;margin-bottom:10px}
+.solution-headline{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:600;color:var(--dark);margin-bottom:10px;line-height:1.35}
+.solution-body{font-size:16px;color:var(--warm-gray);line-height:1.75;font-weight:300}
+.solution-body strong{color:var(--dark);font-weight:600}
+.pair-divider{width:48px;height:2px;background:var(--gold);margin:0 auto}
+.system-section{padding:72px 24px;background:var(--deep-navy);color:var(--cream)}
+.system-inner{max-width:700px;margin:0 auto}
+.system-label{font-size:12px;text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-weight:600;margin-bottom:16px;text-align:center}
+.system-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(26px,4vw,34px);font-weight:700;text-align:center;margin-bottom:16px;line-height:1.25}
+.system-sub{font-size:17px;color:#A9A4A0;font-weight:300;text-align:center;line-height:1.75;margin-bottom:48px;max-width:580px;margin-left:auto;margin-right:auto}
+.phase-item{display:grid;grid-template-columns:72px 1fr;gap:20px;margin-bottom:32px;align-items:start}
+.phase-badge{width:72px;height:72px;border:2px solid var(--gold);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.phase-badge-num{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;color:var(--gold);line-height:1}
+.phase-badge-label{font-size:9px;text-transform:uppercase;letter-spacing:1px;color:#908B85;font-weight:600;margin-top:2px}
+.phase-name{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:600;color:var(--cream);margin-bottom:4px}
+.phase-time{font-size:13px;color:var(--gold);font-weight:500;margin-bottom:6px}
+.phase-desc{font-size:16px;color:#A9A4A0;line-height:1.7;font-weight:300}
+.guarantee-section{padding:56px 24px;background:var(--off-white);border-top:1px solid var(--light-gray);border-bottom:1px solid var(--light-gray);text-align:center}
+.guarantee-inner{max-width:600px;margin:0 auto}
+.guarantee-title{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;color:var(--deep-navy);margin-bottom:16px}
+.guarantee-text{font-size:17px;color:var(--warm-gray);line-height:1.75;font-weight:300}
+.guarantee-text strong{color:var(--dark);font-weight:600}
+.book-section{padding:80px 24px;background:var(--cream)}
+.book-inner{max-width:640px;margin:0 auto;text-align:center}
+.book-label{font-size:12px;text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-weight:600;margin-bottom:16px}
+.book-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(26px,4vw,34px);font-weight:700;color:var(--deep-navy);margin-bottom:16px;line-height:1.25}
+.book-text{font-size:17px;color:var(--warm-gray);font-weight:300;line-height:1.75;margin-bottom:36px;max-width:520px;margin-left:auto;margin-right:auto}
+.calendar-embed{background:#fff;border:1px solid var(--light-gray);border-radius:6px;padding:60px 24px;text-align:center;margin-bottom:24px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.calendar-embed-label{font-size:14px;color:var(--warm-gray);font-weight:300;font-style:italic}
+.calendar-embed-note{font-size:12px;color:#B0ABA5;margin-top:12px}
+.book-note{font-size:15px;color:var(--warm-gray);font-weight:300;line-height:1.65;margin-top:20px;text-align:left}
+.book-note strong{color:var(--dark);font-weight:500}
+.trust-strip{padding:40px 24px;background:var(--deep-navy);text-align:center}
+.trust-facts{display:flex;justify-content:center;gap:40px;flex-wrap:wrap}
+.trust-num{font-family:'Playfair Display',Georgia,serif;font-size:26px;font-weight:700;color:var(--cream)}
+.trust-label{font-size:12px;color:#7A756F;text-transform:uppercase;letter-spacing:1.5px;font-weight:500;margin-top:4px}
+.footer{padding:28px 24px;background:var(--deep-navy);text-align:center;font-size:13px;color:#4A4540;border-top:1px solid rgba(184,148,62,.1)}
+@media(max-width:600px){.phase-item{grid-template-columns:1fr}.phase-badge{margin:0 auto 8px}}
+</style>
+</head>
+<body>
+
+<section class="hero"><div class="hero-inner">
+  <div class="hero-label">The Arena Partners</div>
+  <h1 class="hero-title">The Transferable Exit System™ was built for owners who refuse to become <em>another cautionary tale.</em></h1>
+  <p class="hero-sub">Watch this before you talk to anyone about your business — your CPA, your attorney, a broker, or a buyer. What you don't know about your own exit is costing you more than you think.</p>
+  <div class="vsl-box"><div class="play-btn"></div></div>
+  <div class="vsl-caption">"What No One Tells You About Selling The Business You Built" — 9 min</div>
+</div></section>
+
+<section class="intro-bar"><div class="inner">
+  <div class="intro-headline">Every one of these stories is real.<br>Every one was <em>avoidable.</em></div>
+  <div class="intro-sub">The Transferable Exit System was created because we watched too many owners lose everything they built — not because they failed, but because nobody showed them what was coming.</div>
+</div></section>
+
+<section class="pair-section"><div class="pair-inner">
+
+  <div class="pain-header"><div class="pain-num">Pain Point 01</div><div class="pain-title">"The Business Can't Run Without Me"</div><div class="pain-stat-line">Owner-dependent businesses sell for 50–70% less — if they sell at all.</div></div>
+  <div class="story-card"><div class="story-tag">What happened to Mr. Tan</div><div class="story-name">A precision engineering firm. Enterprise 50 Award winner. A buyer ready to write a check.</div><div class="story-body">Mr. Tan was 58. He'd won national awards. A competitor approached him with a serious offer. But every critical decision ran through him. No documented processes. No management bench. When he brought his son in as CEO, the business struggled under inexperienced leadership. The buyer walked away.</div><div class="story-cost">The cost: He never received a proper valuation. A willing buyer left because nobody else could run the company.</div></div>
+  <div class="solution-card"><div class="solution-tag">How the Transferable Exit System prevents this</div><div class="solution-headline">We install an operating system, build a leadership team, and prove the business runs without you.</div><div class="solution-body">In Phase 0, Arena installs the Arena Operating System™ — vision, accountability, meeting rhythm, and decision-making frameworks. In Phase 2, we design your Liberation Team: <strong>five key roles assessed, trained, and empowered to run the business.</strong> In Phase 3, you take a 2–4 week planned absence while we track every KPI. When a buyer asks "is this business transferable?" — the answer is documented, tested, and proven.</div></div>
+
+</div></section>
+
+<section class="system-section"><div class="system-inner">
+  <div class="system-label">The Transferable Exit System™</div>
+  <h2 class="system-title">Four phases. 18 months. Self-funded through savings we create.</h2>
+  <p class="system-sub">We start by cutting your back-office costs. Those savings fund the entire engagement. By the time we get to market, your business runs on systems, your EBITDA is up, and the founder isn't the business anymore. That's what transferable means.</p>
+  <div class="phase-item"><div class="phase-badge"><div class="phase-badge-num">0</div><div class="phase-badge-label">Align</div></div><div><div class="phase-name">Get the House in Order</div><div class="phase-time">Weeks 1–3</div><div class="phase-desc">Arena Operating System™ installed. Vision, values, accountability, meeting rhythm. Your team feels the shift from Day 1.</div></div></div>
+  <div class="phase-item"><div class="phase-badge"><div class="phase-badge-num">1</div><div class="phase-badge-label">Save</div></div><div><div class="phase-name">Document the Back Office. Cut the Costs.</div><div class="phase-time">Weeks 3–10</div><div class="phase-desc">Every back-office process mapped and documented. Our operations partner deploys managed services and automation. Up to 50% payroll reduction. Savings begin — and they fund everything that follows.</div></div></div>
+  <div class="phase-item"><div class="phase-badge"><div class="phase-badge-num">2</div><div class="phase-badge-label">Build</div></div><div><div class="phase-name">Build the Business That Runs Without You</div><div class="phase-time">Months 3–12</div><div class="phase-desc">Sales process. Marketing engine. Leadership team. Client transitions. EBITDA optimization. 21 named deliverables that prove to a buyer: this business is transferable.</div></div></div>
+  <div class="phase-item"><div class="phase-badge"><div class="phase-badge-num">3</div><div class="phase-badge-label">Exit</div></div><div><div class="phase-name">Prove It. Package It. Close It.</div><div class="phase-time">Months 12–18</div><div class="phase-desc">Founder stress test. CIM built. Buyer list qualified. Freedom Blueprint designed. Deal structured. We either buy the company through our PE partner — or take you to market. You choose.</div></div></div>
+</div></section>
+
+<section style="padding:72px 24px;background:var(--off-white);border-top:1px solid var(--light-gray)"><div style="max-width:700px;margin:0 auto">
+  <div style="font-size:12px;text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-weight:600;margin-bottom:16px;text-align:center">The Investment</div>
+  <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(24px,3.5vw,32px);font-weight:700;color:var(--deep-navy);margin-bottom:24px;line-height:1.25;text-align:center">What Does This Cost?</h2>
+  
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:40px">
+    <div style="padding:28px;background:#fff;border-radius:4px;border:1px solid var(--light-gray)">
+      <div style="font-size:13px;text-transform:uppercase;letter-spacing:2px;color:var(--gold);font-weight:600;margin-bottom:10px">Base Fee</div>
+      <div style="font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:700;color:var(--deep-navy);margin-bottom:8px">[Custom Quote]</div>
+      <div style="font-size:14px;color:var(--warm-gray);line-height:1.6;font-weight:300">Based on your revenue, complexity, and timeline. We quote after Call 1.</div>
+    </div>
+    <div style="padding:28px;background:#fff;border-radius:4px;border:1px solid var(--light-gray)">
+      <div style="font-size:13px;text-transform:uppercase;letter-spacing:2px;color:var(--forest);font-weight:600;margin-bottom:10px">Your Cost</div>
+      <div style="font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:700;color:var(--forest);margin-bottom:8px">$0 Until We Save</div>
+      <div style="font-size:14px;color:var(--warm-gray);line-height:1.6;font-weight:300">We don't invoice until back-office savings exceed our fee. Then monthly installments.</div>
+    </div>
+  </div>
+
+  <div style="padding:28px;background:var(--green-bg);border-left:3px solid var(--forest)">
+    <div style="font-size:15px;color:var(--warm-gray);line-height:1.75;font-weight:300"><strong style="color:var(--dark)">The math is simple:</strong> If we save you $150K in Phase 1 and your fee is $120K, you're immediately profitable. You pay nothing until then — and when you do, it's from money we created. That's not a sales pitch. That's arithmetic.</div>
+  </div>
+</div></section>
+
+<section class="guarantee-section"><div class="guarantee-inner">
+  <div class="guarantee-title">Our Guarantee: We Don't Get Paid Until You Save Money.</div>
+  <div class="guarantee-text"><strong>Here's how it works:</strong> We bill nothing until back-office savings exceed our engagement fee. Once savings hit that threshold, we invoice monthly in equal installments. If we don't hit savings targets, we keep working — unpaid — until we do.<br><br>Translation: We eat the risk. You don't.</div>
+</div></section>
+
+<section class="book-section"><div class="book-inner">
+  <div class="book-label">How This Works</div>
+  <h2 class="book-title">Your Exit is Worth Preparing For. Here's How We Do It.</h2>
+  <p class="book-text">Two conversations. One diagnostic report. Real numbers.</p>
+  
+  <div style="padding:32px 0;border-bottom:1px solid var(--light-gray);">
+    <div style="font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:600;color:var(--deep-navy);margin-bottom:8px">Call 1: Qualification</div>
+    <div style="font-size:15px;color:var(--warm-gray);line-height:1.7;font-weight:300">15 minutes. We ask eight questions. You tell us about your business, your timeline, and what matters most. We either agree to move forward or tell you straight up if we're not the fit.</div>
+  </div>
+
+  <div style="padding:32px 0;border-bottom:1px solid var(--light-gray);">
+    <div style="font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:600;color:var(--deep-navy);margin-bottom:8px">Value Gap Report: Between Calls</div>
+    <div style="font-size:15px;color:var(--warm-gray);line-height:1.7;font-weight:300">We run your business through our valuation model. You get a report showing: current enterprise value, realistic exit value in 18 months, the gap in real dollars, and which levers move the needle most. This is the conversation starter.</div>
+  </div>
+
+  <div style="padding:32px 0;">
+    <div style="font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:600;color:var(--deep-navy);margin-bottom:8px">Call 2: The Deep Dive</div>
+    <div style="font-size:15px;color:var(--warm-gray);line-height:1.7;font-weight:300">30 minutes. You've seen your real number. We show you exactly how we close the gap: which processes we'd document, where the cost cuts come from, how we build your team. Then we tell you the fee, timeline, and what success looks like.</div>
+  </div>
+
+  <div style="margin-top:40px;padding:28px;background:var(--off-white);border-left:3px solid var(--gold)">
+    <div style="font-size:13px;color:var(--warm-gray);text-transform:uppercase;letter-spacing:2px;font-weight:600;margin-bottom:8px">Ready?</div>
+    <div style="font-size:16px;color:var(--dark);font-weight:500;margin-bottom:16px">Book your qualification call. Takes 15 minutes.</div>
+    <div class="calendar-embed"><div class="calendar-embed-label">[ Calendly or GHL calendar embed goes here ]</div><div class="calendar-embed-note">Pick a time. You'll get a confirmation + a 5-min prep email.</div></div>
+  </div>
+
+  <div class="book-note"><strong>Why two calls?</strong> Because most owners don't know what they don't know. The Value Gap Report changes how you think about your exit. When we talk the second time, you're asking better questions. And we can give you a real proposal instead of generic advice.</div>
+</div></section>
+
+<section class="trust-strip"><div class="trust-facts">
+  <div><div class="trust-num">4</div><div class="trust-label">Clients / Quarter</div></div>
+  <div><div class="trust-num">15 min</div><div class="trust-label">Call 1 Qualification</div></div>
+  <div><div class="trust-num">$0</div><div class="trust-label">Until Savings Exceed Fee</div></div>
+  <div><div class="trust-num">18 months</div><div class="trust-label">To Transferable Exit</div></div>
+</div></section>
+
+<footer class="footer">
+  <p>&copy; 2026 The Arena Partners, LLC &middot; 3555 Timmons Lane, Suite 1140, Houston, TX 77027</p>
+  <p style="margin-top:6px">Results vary. This page provides information, not guarantees of specific outcomes.</p>
+</footer>
+</body>
+</html>
