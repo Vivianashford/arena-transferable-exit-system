@@ -162,17 +162,9 @@ body{font-family:'Source Sans 3',Georgia,serif;background:var(--cream);color:var
     <div style="font-size:16px;color:var(--dark);font-weight:500;margin-bottom:16px">Book your qualification call. Takes 15 minutes.</div>
 
     <!-- Capacity Badge -->
-    <div id="capacity-badge" style="display:flex;align-items:center;justify-content:center;gap:12px;background:var(--deep-navy);border:1px solid var(--gold);border-radius:6px;padding:14px 24px;margin-bottom:20px;max-width:380px;margin-left:auto;margin-right:auto">
-      <div style="display:flex;align-items:center;gap:6px">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B8943E" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        <span style="font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--gold);font-weight:600">Limited Onboarding Capacity</span>
-      </div>
-      <div style="width:1px;height:28px;background:rgba(184,148,62,.3)"></div>
-      <div style="text-align:center">
-        <div style="font-family:'Playfair Display',Georgia,serif;font-size:11px;color:#A9A4A0;text-transform:uppercase;letter-spacing:1px" id="capacity-month"></div>
-        <div style="font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700;color:var(--cream);line-height:1" id="capacity-count"></div>
-        <div style="font-size:10px;color:#7A756F;text-transform:uppercase;letter-spacing:1px">Companies</div>
-      </div>
+    <div id="capacity-badge" style="display:flex;align-items:center;justify-content:center;gap:8px;background:var(--deep-navy);border:1px solid var(--gold);border-radius:6px;padding:14px 24px;margin-bottom:20px;max-width:420px;margin-left:auto;margin-right:auto">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B8943E" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      <span id="capacity-text" style="font-size:14px;color:#B0ABA5;font-family:'Source Sans 3',Georgia,serif"></span>
     </div>
     <script>
     (function(){
@@ -180,11 +172,9 @@ body{font-family:'Source Sans 3',Georgia,serif;background:var(--cream);color:var
       var month=now.toLocaleString('en-US',{month:'long'});
       var day=now.getDate();
       var daysInMonth=new Date(now.getFullYear(),now.getMonth()+1,0).getDate();
-      // Start at 7, end at 2. Drop 5 over the month.
       var progress=day/daysInMonth;
       var spots=Math.max(2,Math.round(7-5*progress));
-      document.getElementById('capacity-month').textContent=month+':';
-      document.getElementById('capacity-count').textContent=spots;
+      document.getElementById('capacity-text').textContent='We can only work with '+spots+' companies this '+month+'.';
     })();
     </script>
 
